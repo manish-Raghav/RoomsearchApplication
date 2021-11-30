@@ -43,3 +43,7 @@ dependencies {
     implementation 'com.airbnb.android:lottie:4.2.0'
     implementation 'com.android.volley:volley:1.2.0'
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
